@@ -1,0 +1,18 @@
+{
+  "name": "project-management-system",
+  "version": "1.0.0",
+  "description": "A project management application for learning NODE JS",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node index.js"
+  },
+  "keywords": [
+    "backend",
+    "API",
+    "creations",
+    "NODE"
+  ],
+  "author": "Devam",
+  "license": "ISC"
+}
